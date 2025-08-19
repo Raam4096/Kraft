@@ -1,0 +1,211 @@
+* {
+    font-family: sans-serif;
+    padding: 0px;
+    margin: 0px;
+}
+
+nav {
+    display: flex;    
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+}
+
+.nav-brand {
+    margin-left: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px; /* 🔥 reduced gap so logo is closer to text */
+    align-items: center;
+}
+
+nav ol li {
+    display: inline;
+    margin-right: 40px;
+}
+
+.nav-actions {
+    margin-right: 40px;
+}
+
+.btn-login {
+    border: white;
+    border-radius: 10px;
+    height: 35px;
+    width: 60px;
+    margin-right: 10px;
+    background-color: white;
+}
+
+.btn-signup {
+    border: white;
+    border-radius: 10px;
+    height: 35px;
+    width: 60px;
+    color: white;
+    background-color: #7F56D9;
+}
+
+.about-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    place-items: center;
+    margin: 50px;
+    margin-bottom: 70px;
+}
+
+
+.about-image {
+    float: left;
+    margin-right: 50px;
+}
+
+.about-photo {
+  margin-left: 0;
+  margin-top: 40px;
+    height: 400px;
+    width: 300px;
+}
+
+.about-extra {
+    display: none;
+}
+
+.about-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 30px;
+    gap: 50px;
+    background-color: #F9FAFB;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.stats-row {
+    display: flex;
+    gap: 150px;
+}
+
+.stats {
+    margin-top: 50px;
+    display: inline-flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.nav-toggle {
+    display: none;
+    
+}
+
+
+.stats h1 {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+/* ✅ Company Logos Section */
+.company-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.company-heading {
+    color: #475467;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+/* 👇 Desktop: logos in one horizontal row */
+.company-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: nowrap;   /* stay in one row */
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.company-logo-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: 600;
+    color: #344054;
+    font-size: 16px;
+    white-space: nowrap; /* prevents text wrapping */
+}
+
+.company-logo-item img {
+    width: 28px;
+    height: 28px;
+}
+
+@media (max-width : 768px) {
+    .about-extra {
+        margin-top: 50px;
+        display: block;
+    }
+
+    .about-container {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .stats-row {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-image {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .about-photo {
+    height: 400px;
+    width: 300px;
+}
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-actions {
+        display: none;
+    }
+
+    .toggle-icon {
+        width: 20px;
+        height: 20px;
+        margin: 40px;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    /* ✅ Mobile layout for company logos */
+    .company-logos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 20px;
+    justify-items: center; /* center align logos */
+    }
+}
